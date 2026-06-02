@@ -1,0 +1,20 @@
+# Ignore private config with secrets
+back/src/main/resources/application-private.yml
+# Ignore private config with secrets
+back/src/main/resources/application-private.yml
+
+# IDE/editor
+.idea/
+.vscode/
+
+# Dependencies/build
+front/node_modules/
+back/target/
+back-fastapi/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+uploads/
+
+# Docs (local notes/diagrams)
+docs/

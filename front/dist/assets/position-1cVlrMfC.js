@@ -1,0 +1,1 @@
+import{b as s}from"./index-8Mc3XbOI.js";const i={getList:async t=>await s.get("/hr/positions",{params:t}),getAll:async()=>await s.get("/hr/positions/all"),getById:async t=>await s.get(`/hr/positions/${t}`),create:async t=>await s.post("/hr/positions",t),update:async(t,a)=>await s.put(`/hr/positions/${t}`,a),delete:async t=>{await s.delete(`/hr/positions/${t}`)}};export{i as p};
